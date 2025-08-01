@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Height and Width Examples</title>
+  <style>
+    .box {
+      margin: 20px;
+      padding: 20px;
+      font-weight: bold;
+      border: 1px solid black;
+      color: black;
+    }
+
+    .fixed {
+      width: 300px;
+      height: 100px;
+      background-color: #d8c5f7;
+    }
+
+    .percent {
+      width: 80%;
+      height: 100px;
+      background-color: #fcd2c2;
+    }
+
+    .viewport {
+      width: 60vw;
+      height: 20vh;
+      background-color: #c2e6e4;
+    }
+
+    .minmax {
+      min-height: 80px;
+      max-width: 90%;
+      background-color: #fef3b0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Height and Width Examples</h1>
+
+  <div class="box fixed">Fixed dimensions (px)</div>
+  <div class="box percent">Relative dimensions (%)</div>
+  <div class="box viewport">Viewport units (vw/vh)</div>
+  <div class="box minmax">Min/Max dimensions</div>
+
+</body>
+</html>
